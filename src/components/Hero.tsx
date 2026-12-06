@@ -30,6 +30,14 @@ export function Hero() {
             >
               Get in touch
             </a>
+            <a
+              href={profile.everybuild}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-ink/25 bg-paper px-6 py-3 text-sm font-medium text-ink transition hover:border-sage hover:text-sage-deep"
+            >
+              Everybuild ↗
+            </a>
           </div>
         </div>
         <div className="relative mx-auto w-full max-w-md lg:mx-0 lg:justify-self-end">

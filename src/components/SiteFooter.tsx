@@ -8,6 +8,15 @@ export function SiteFooter() {
         <p>
           Life sciences · regulatory digital transformation ·{" "}
           <a
+            href={profile.everybuild}
+            className="prose-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Everybuild
+          </a>{" "}
+          ·{" "}
+          <a
             href={profile.karuna}
             className="prose-link"
             target="_blank"

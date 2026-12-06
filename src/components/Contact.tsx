@@ -33,6 +33,14 @@ export function Contact() {
           >
             GitHub
           </a>
+          <a
+            className="prose-link w-fit"
+            href={profile.everybuild}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Everybuild — AI studio (everybuild.ai)
+          </a>
         </div>
       </div>
     </section>

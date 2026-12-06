@@ -10,6 +10,7 @@ export const profile = {
   phone: "+49 151 54094870",
   linkedin: "https://www.linkedin.com/in/karandeepsingh2/",
   github: "https://github.com/karansingh2427",
+  everybuild: "https://everybuild.ai",
   karuna: "https://www.karuna-space.com/",
   karunaEmail: "karan@karuna-space.com",
   about: [
