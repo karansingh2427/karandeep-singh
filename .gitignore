@@ -43,3 +43,6 @@ profile_picture.png
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local dev-server config with machine paths
+.claude/launch.json
